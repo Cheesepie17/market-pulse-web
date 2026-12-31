@@ -620,42 +620,42 @@
       <div class="grid grid-cols-2 md:grid-cols-5 gap-3">
         <div class="slab-card rounded-2xl p-3.5">
           <div class="text-[10px] font-semibold uppercase tracking-wide" style="color: var(--muted);">Net Profit (Dec)</div>
-          <div class="text-lg font-bold tabular mt-1" style="color: #D14E60;">-$2,266.00</div>
-          <span class="inline-block mt-1 px-1.5 py-0.5 rounded text-[10px] font-semibold tabular" style="background: rgba(209,78,96,0.10); color: #A63343;">-8.1%</span>
+          <div id="jKpiNetVal" class="text-lg font-bold tabular mt-1" style="color: #D14E60;">-$295.00</div>
+          <span id="jKpiNetPct" class="inline-block mt-1 px-1.5 py-0.5 rounded text-[10px] font-semibold tabular" style="background: rgba(209,78,96,0.10); color: #A63343;">-1.1%</span>
         </div>
         <div class="slab-card rounded-2xl p-3.5">
           <div class="flex items-center justify-between text-[10px] font-semibold uppercase tracking-wide" style="color: var(--muted);">
-            <span>Win Rate</span><span class="normal-case tabular">9 / 30</span>
+            <span>Win Rate</span><span id="jKpiWrRatio" class="normal-case tabular">12 / 32</span>
           </div>
-          <div class="text-lg font-bold tabular mt-1">30.0%</div>
+          <div id="jKpiWrVal" class="text-lg font-bold tabular mt-1">37.5%</div>
           <div class="h-1.5 rounded-full mt-2 overflow-hidden" style="background: rgba(31,33,36,0.08);">
-            <div class="h-full rounded-full" style="width: 30%; background: #22A06B;"></div>
+            <div id="jKpiWrBar" class="h-full rounded-full" style="width: 37.5%; background: #22A06B;"></div>
           </div>
         </div>
         <div class="slab-card rounded-2xl p-3.5">
           <div class="flex items-center justify-between text-[10px] font-semibold uppercase tracking-wide" style="color: var(--muted);">
             <span>Profit Factor</span>
-            <span class="normal-case px-1.5 py-0.5 rounded text-[9px] font-semibold" style="background: rgba(209,78,96,0.12); color: #A63343;">Below 1.0</span>
+            <span id="jKpiPfBadge" class="normal-case px-1.5 py-0.5 rounded text-[9px] font-semibold" style="background: rgba(209,78,96,0.12); color: #A63343;">Below 1.0</span>
           </div>
-          <div class="text-lg font-bold tabular mt-1">0.77</div>
-          <div class="text-[10px] mt-1" style="color: var(--muted);">ควรทบทวน R:R</div>
+          <div id="jKpiPfVal" class="text-lg font-bold tabular mt-1">0.97</div>
+          <div id="jKpiPfNote" class="text-[10px] mt-1" style="color: var(--muted);">ควรทบทวน R:R</div>
         </div>
         <div class="slab-card rounded-2xl p-3.5">
           <div class="text-[10px] font-semibold uppercase tracking-wide" style="color: var(--muted);">Avg Win / Loss</div>
           <div class="flex items-baseline gap-1.5 mt-1 tabular">
-            <span class="text-sm font-bold" style="color: #166B45;">+$824</span>
+            <span id="jKpiAvgWin" class="text-sm font-bold" style="color: #166B45;">+$739</span>
             <span class="text-[11px]" style="color: var(--muted);">/</span>
-            <span class="text-sm font-bold" style="color: #A63343;">-$692</span>
+            <span id="jKpiAvgLoss" class="text-sm font-bold" style="color: #A63343;">-$705</span>
           </div>
-          <div class="text-[10px] mt-1 tabular" style="color: var(--muted);">Vol $403.25 · Sharpe -0.33</div>
+          <div id="jKpiVol" class="text-[10px] mt-1 tabular" style="color: var(--muted);">Vol $156.88</div>
         </div>
         <div class="slab-card rounded-2xl p-3.5 col-span-2 md:col-span-1">
           <div class="flex items-center justify-between text-[10px] font-semibold uppercase tracking-wide" style="color: var(--muted);">
             <span>Best Day</span>
             <span class="normal-case px-1.5 py-0.5 rounded text-[9px] font-semibold" style="background: rgba(34,160,107,0.12); color: #166B45;">TOP</span>
           </div>
-          <div class="text-lg font-bold tabular mt-1" style="color: #166B45;">+$3,200.00</div>
-          <div class="text-[10px] mt-1" style="color: var(--muted);">Dec 9 (2 trades · XAU)</div>
+          <div id="jKpiBestVal" class="text-lg font-bold tabular mt-1" style="color: #166B45;">+$3,200.00</div>
+          <div id="jKpiBestSub" class="text-[10px] mt-1" style="color: var(--muted);">Dec 9 (2 tr)</div>
         </div>
       </div>
 
@@ -664,7 +664,7 @@
           <div class="flex items-center gap-3 text-[10px] font-medium" style="color: var(--muted);">
             <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: #22A06B;"></span>Profit</span>
             <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: #D14E60;"></span>Loss</span>
-            <span class="flex items-center gap-1"><span class="inline-block w-3.5 h-3.5 rounded-full text-center text-[7px] font-bold leading-[14px] text-white" style="background: #1F2124;">29</span>Today</span>
+            <span class="flex items-center gap-1"><span class="inline-block w-3.5 h-3.5 rounded-full text-center text-[7px] font-bold leading-[14px] text-white" style="background: #1F2124;">31</span>Today</span>
             <span class="flex items-center gap-1"><span style="color:#9A783C;">▲</span>Mistake</span>
           </div>
           <div class="text-[11px] font-semibold tabular" style="color: var(--text);">December 2026</div>
@@ -1193,7 +1193,7 @@
 
 
     // ==================== TRADING JOURNAL DATA (DECEMBER 2026) ====================
-    const journalTrades = {
+    let journalTrades = {
       1:  { pnl: -440,  sym: 'XAU', t: 3, notes: 0, mistake: false },
       2:  { pnl: 20,    sym: 'XAU', t: 1, notes: 0, mistake: false },
       3:  { pnl: -420,  sym: 'XAU', t: 1, notes: 0, mistake: false },
@@ -1210,18 +1210,117 @@
       21: { pnl: -900,  sym: 'XAU', t: 1, notes: 0, mistake: true  },
       22: { pnl: -1036, sym: 'XAU', t: 3, notes: 2, mistake: true  },
       28: { pnl: 346,   sym: 'XAU', t: 2, notes: 2, mistake: true  },
-      29: { pnl: -520,  sym: 'XAU', t: 1, notes: 1, mistake: true  },
+      29: { pnl: 448,   sym: 'XAU', t: 2, notes: 2, mistake: false },
+      30: { pnl: 1003,  sym: 'XAU', t: 1, notes: 1, mistake: false },
     };
-    const journalWeeks = [
-      { id: 'W1', days: [null, null, 1, 2, 3, 4, 5], pnl: -1250, meta: '4D • 7T' },
-      { id: 'W2', days: [6, 7, 8, 9, 10, 11, 12], pnl: 2290, meta: '4D • 9T' },
-      { id: 'W3', days: [13, 14, 15, 16, 17, 18, 19], pnl: -1196, meta: '5D • 7T' },
-      { id: 'W4', days: [20, 21, 22, 23, 24, 25, 26], pnl: -1936, meta: '2D • 4T' },
-      { id: 'W5', days: [27, 28, 29, 30, 31, null, null], pnl: -174, meta: '2D • 3T' },
+    const journalWeeksDef = [
+      { id: 'W1', days: [null, null, 1, 2, 3, 4, 5] },
+      { id: 'W2', days: [6, 7, 8, 9, 10, 11, 12] },
+      { id: 'W3', days: [13, 14, 15, 16, 17, 18, 19] },
+      { id: 'W4', days: [20, 21, 22, 23, 24, 25, 26] },
+      { id: 'W5', days: [27, 28, 29, 30, 31, null, null] },
     ];
-    let selectedDay = 29;
+    let journalWeeks = [];
+    function recomputeJournalWeeks() {
+      journalWeeks = journalWeeksDef.map(w => {
+        let pnl = 0, dCnt = 0, tCnt = 0;
+        w.days.forEach(d => {
+          if (d && journalTrades[d]) {
+            pnl += Number(journalTrades[d].pnl || 0);
+            dCnt += 1;
+            tCnt += Number(journalTrades[d].t || 0);
+          }
+        });
+        return { ...w, pnl, meta: `${dCnt}D • ${tCnt}T` };
+      });
+    }
+    recomputeJournalWeeks();
+
+    const todayBkkDay = (() => {
+      const s = new Date().toLocaleString('en-US', { timeZone: 'Asia/Bangkok', day: 'numeric' });
+      const n = Number(s);
+      return Number.isFinite(n) ? n : 31;
+    })();
+    let selectedDay = journalTrades[todayBkkDay] ? todayBkkDay : 30;
     const fmtUsd = v => (v >= 0 ? '+$' : '-$') + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     const fmtUsdShort = v => (v >= 0 ? '+$' : '-$') + Math.abs(v).toLocaleString('en-US');
+
+    function applyJournalFromSupabase(monthObj) {
+      if (!monthObj || !monthObj.days) return;
+      const next = {};
+      Object.entries(monthObj.days).forEach(([dStr, rec]) => {
+        const d = Number(dStr);
+        if (!Number.isFinite(d)) return;
+        const symRaw = String(rec.pair || 'XAUUSD');
+        const sym = symRaw.replace(/USD$/i, '') || symRaw;
+        const list = Array.isArray(rec.tradesList) ? rec.tradesList : [];
+        const hasMistake = list.some(t => /mistake|fomo|revenge|ผิดพลาด/i.test(String(t.notes || '') + ' ' + String(t.setup || '')));
+        const notesCnt = list.reduce((acc, t) => acc + ((t.notes && String(t.notes).trim()) || (Array.isArray(t.images) && t.images.length) ? 1 : 0), 0);
+        next[d] = {
+          pnl: Number(rec.pnl || 0),
+          sym,
+          t: Number(rec.trades || list.length || 0),
+          notes: notesCnt,
+          mistake: hasMistake
+        };
+      });
+      if (Object.keys(next).length) {
+        journalTrades = next;
+        recomputeJournalWeeks();
+        const activeDays = Object.keys(journalTrades).map(Number).sort((a, b) => b - a);
+        if (!journalTrades[selectedDay] && activeDays.length) selectedDay = activeDays[0];
+      }
+
+      const m = monthObj.metrics || {};
+      const net = Number(m.netProfit ?? 0);
+      const netEl = document.getElementById('jKpiNetVal');
+      const pctEl = document.getElementById('jKpiNetPct');
+      if (netEl) {
+        netEl.textContent = fmtUsd(net);
+        netEl.style.color = net >= 0 ? '#166B45' : '#D14E60';
+      }
+      if (pctEl && m.pct) {
+        pctEl.textContent = m.pct;
+        pctEl.style.background = net >= 0 ? 'rgba(34,160,107,0.12)' : 'rgba(209,78,96,0.10)';
+        pctEl.style.color = net >= 0 ? '#166B45' : '#A63343';
+      }
+      const wrVal = Number(m.winRate ?? 0);
+      const wrRatioEl = document.getElementById('jKpiWrRatio');
+      const wrEl = document.getElementById('jKpiWrVal');
+      const wrBar = document.getElementById('jKpiWrBar');
+      if (wrRatioEl && m.trades != null) wrRatioEl.textContent = `${m.winningTrades ?? 0} / ${m.trades}`;
+      if (wrEl) wrEl.textContent = `${wrVal.toFixed(1)}%`;
+      if (wrBar) wrBar.style.width = `${Math.max(0, Math.min(100, wrVal))}%`;
+
+      const pf = Number(m.profitFactor ?? 0);
+      const pfValEl = document.getElementById('jKpiPfVal');
+      const pfBadgeEl = document.getElementById('jKpiPfBadge');
+      const pfNoteEl = document.getElementById('jKpiPfNote');
+      if (pfValEl) pfValEl.textContent = pf.toFixed(2);
+      if (pfBadgeEl) {
+        const ok = pf >= 1.0;
+        pfBadgeEl.textContent = ok ? 'Above 1.0' : 'Below 1.0';
+        pfBadgeEl.style.background = ok ? 'rgba(34,160,107,0.12)' : 'rgba(209,78,96,0.12)';
+        pfBadgeEl.style.color = ok ? '#166B45' : '#A63343';
+      }
+      if (pfNoteEl) pfNoteEl.textContent = pf >= 1.0 ? 'ระบบได้เปรียบ' : 'ควรทบทวน R:R';
+
+      const avgW = Number(m.avgWin ?? 0);
+      const avgL = Number(m.avgLoss ?? 0);
+      const avgWEl = document.getElementById('jKpiAvgWin');
+      const avgLEl = document.getElementById('jKpiAvgLoss');
+      const volEl = document.getElementById('jKpiVol');
+      if (avgWEl) avgWEl.textContent = `+$${Math.round(avgW).toLocaleString('en-US')}`;
+      if (avgLEl) avgLEl.textContent = `-$${Math.round(Math.abs(avgL)).toLocaleString('en-US')}`;
+      if (volEl && m.volatility != null) volEl.textContent = `Vol $${Number(m.volatility).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+
+      const bestV = document.getElementById('jKpiBestVal');
+      const bestS = document.getElementById('jKpiBestSub');
+      if (bestV && m.bestDayVal) bestV.textContent = m.bestDayVal;
+      if (bestS && m.bestDaySub) bestS.textContent = m.bestDaySub;
+
+      renderJournal();
+    }
 
     function renderJournal() {
       const grid = document.getElementById('journalGrid');
@@ -1231,7 +1330,7 @@
         const dayCells = w.days.map(d => {
           if (!d) return `<div class="hidden sm:block rounded-xl min-h-[66px]"></div>`;
           const rec = journalTrades[d];
-          const isToday = d === 29;
+          const isToday = d === todayBkkDay;
           const isSel = d === selectedDay;
           if (!rec) {
             return `<div class="ws-empty rounded-xl min-h-[40px] sm:min-h-[66px] p-1.5 sm:p-2 flex flex-col justify-between">
@@ -1304,7 +1403,7 @@
                 <span class="text-sm font-bold tabular" style="color:${col};">${fmtUsd(rec.pnl)}</span>
                 <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold" style="background: rgba(31,33,36,0.06);">${rec.sym} · ${rec.t} Trade${rec.t > 1 ? 's' : ''}</span>
                 ${rec.mistake ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold" style="background: rgba(168,135,79,0.15); color:#7C612F;">▲ Mistake flagged</span>` : ''}
-                ${selectedDay === 29 ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold" style="background: rgba(31,33,36,0.08);">Today</span>` : ''}
+                ${selectedDay === todayBkkDay ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold" style="background: rgba(31,33,36,0.08);">Today</span>` : ''}
               </div>
               <div class="text-[11px] mt-0.5" style="color: var(--muted);">${rec.notes ? `มีบันทึกทบทวน ${rec.notes} รายการ` : 'ยังไม่มีบันทึกทบทวนสำหรับวันนี้'}</div>
             </div>
@@ -1352,7 +1451,7 @@
     });
     document.getElementById('copyPnlCardBtn').addEventListener('click', () => toast('โหมดตัวอย่าง · พร้อมเชื่อม export PNG จากแอปจริง'));
     document.getElementById('jAddBtn').addEventListener('click', () => toast('โหมดตัวอย่าง · ฟอร์มจดบันทึกไม้ใหม่จะเชื่อมกับ Supabase'));
-    document.getElementById('jRecapBtn').addEventListener('click', () => toast('Recap วันนี้ · Dec 29: -$520.00 (1T · XAU)'));
+    document.getElementById('jRecapBtn').addEventListener('click', () => { const r = journalTrades[selectedDay]; toast(r ? `Recap · Dec ${selectedDay}: ${fmtUsd(r.pnl)} (${r.t}T · ${r.sym})` : 'ยังไม่มีข้อมูลเทรดวันนี้'); });
 
     renderJournal();
     setTab('room');
@@ -1432,15 +1531,20 @@
 
       // Fast, reliable direct REST fetch (works with sb_publishable_ keys even before SDK finishes)
       try {
-        const [newsData, evData] = await Promise.all([
+        const [newsData, evData, jData] = await Promise.all([
           fetchTableRest(`discord_news?select=*&published_at=gte.${cutoff}&order=published_at.desc&limit=100`),
-          fetchTableRest(`us_economic_events?select=*&event_at=gte.${cutoff}&order=event_at.asc&limit=120`)
+          fetchTableRest(`us_economic_events?select=*&event_at=gte.${cutoff}&order=event_at.asc&limit=120`),
+          fetchTableRest(`user_journal?select=data,updated_at&id=eq.cheese17`).catch(() => [])
         ]);
         if (Array.isArray(newsData) && newsData.length) {
           state.news = newsData.map(mapNewsRow);
         }
         if (Array.isArray(evData) && evData.length) {
           state.events = evData.map(mapEventRow);
+        }
+        if (Array.isArray(jData) && jData[0] && jData[0].data) {
+          const dKey = '2026-11'; // December 2026 (0-indexed month)
+          if (jData[0].data[dKey]) applyJournalFromSupabase(jData[0].data[dKey]);
         }
         renderAll();
       } catch (err) {
@@ -1479,6 +1583,10 @@
               if (Array.isArray(data) && data.length) { state.events = data.map(mapEventRow); renderAll(); }
             })
             .catch(() => {});
+        })
+        .on('postgres_changes', { event: '*', schema: 'public', table: 'user_journal', filter: 'id=eq.cheese17' }, (payload) => {
+          const m = payload.new && payload.new.data && payload.new.data['2026-11'];
+          if (m) applyJournalFromSupabase(m);
         })
         .subscribe();
     }
